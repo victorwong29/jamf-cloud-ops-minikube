@@ -24,7 +24,7 @@ Simulate how Jamf Cloud Operations would operate hosted Jamf instances in a clou
 -	Operator wrapper (Hermes analogue)
 -	Change control documentation
 
-Tooling: Docker (used as driver), Minikube 
+Tooling: Docker (used as driver), Minikube, Atlas (for hermes)
 
 **Summary of steps performed**
 Setting up the local environment.
